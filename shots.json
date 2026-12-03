@@ -1,0 +1,7 @@
+{
+  "shots": [
+    { "name": "1-start.jpg", "params": "?shot=start&seed=12345" },
+    { "name": "2-play.jpg", "params": "?shot=play&seed=12345" },
+    { "name": "3-finish.jpg", "params": "?shot=finish&seed=12345" }
+  ]
+}
